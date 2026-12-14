@@ -1,8 +1,7 @@
-https://ftp.mozilla.org/pub/firefox/releases/161.0/source/firefox-161.0.source.tar.xz
-patches/fix-gcc-ffmpeg.patch
-patches/fix-musl-redefined-prctl_mm_map.patch
+https://ftp.mozilla.org/pub/firefox/releases/162.0/source/firefox-162.0.source.tar.xz
 patches/fix-target-detection.patch
-patches/musl-sandbox.patch
-patches/no-atk.patch
-patches/no-dbus.patch
 patches/no-fribidi.patch
+patches/no-dbus.patch
+patches/no-atk.patch
+patches/fix-gcc-ffmpeg.patch
+patches/iwyu-buffersurface.patch
