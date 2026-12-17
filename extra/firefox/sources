@@ -1,4 +1,4 @@
-https://ftp.mozilla.org/pub/firefox/releases/162.0/source/firefox-162.0.source.tar.xz
+https://ftp.mozilla.org/pub/firefox/releases/162.0.1/source/firefox-162.0.1.source.tar.xz
 patches/fix-target-detection.patch
 patches/no-fribidi.patch
 patches/no-dbus.patch
